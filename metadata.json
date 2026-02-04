@@ -1,0 +1,5 @@
+{
+  "name": "StoryVisualizer AI (Arabic)",
+  "description": "An AI-powered storytelling tool that converts text stories into consistent visual scenes by analyzing character traits and preserving identity across generated images.",
+  "requestFramePermissions": []
+}
